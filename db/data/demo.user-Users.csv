@@ -1,6 +1,6 @@
-ID,name,email,phone
-1,User1,user1@example.com,9000000001
-2,User2,user2@example.com,9000000002
-3,User3,user3@example.com,9000000003
-4,User4,user4@example.com,9000000004
-5,User5,user5@example.com,9000000005
+ID,name,email,phone,roles_ID
+1,User1,user1@example.com,9000000001,1
+2,User2,user2@example.com,9000000002,2
+3,User3,user3@example.com,9000000003,1
+4,User4,user4@example.com,9000000004,2
+5,User5,user5@example.com,9000000005,1

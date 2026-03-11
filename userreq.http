@@ -11,3 +11,7 @@ Content-Type: application/json
     "email": "Aravind@example.com",
     "phone": "9000000006"
 }
+
+###
+
+GET http://localhost:4004/api/v1/Roles
