@@ -1,0 +1,13 @@
+GET http://localhost:4004/api/v1/Users
+
+###
+
+POST http://localhost:4004/api/v1/Users
+Content-Type: application/json
+
+{
+    "ID": 6,
+    "name": "Aravind",
+    "email": "Aravind@example.com",
+    "phone": "9000000006"
+}
