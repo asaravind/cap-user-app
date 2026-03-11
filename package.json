@@ -12,5 +12,15 @@
   "scripts": {
     "start": "cds-serve"
   },
+  "cds": {
+    "requires": {
+      "db": {
+      "kind": "sqlite",
+        "credentials": {
+          "url": "db/userdb.sqlite"
+        }
+	    }
+	  }
+  },
   "private": true
 }
