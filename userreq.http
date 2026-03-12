@@ -16,3 +16,15 @@ Content-Type: application/json
 ###
 
 GET http://localhost:4004/api/v1/Roles
+
+
+###
+
+POST http://localhost:4004/api/v1/Audit
+Content-Type: application/json
+
+{
+  "roles_ID":2,
+  "users_ID":2
+}
+
