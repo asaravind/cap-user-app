@@ -10,27 +10,37 @@
   },
   "devDependencies": {
     "@cap-js/sqlite": "^2",
-    "@sap/cds-dk": "^9"
+    "@sap/cds-dk": "^9",
+    "cds-plugin-ui5": "^0.13.0"
   },
   "scripts": {
-    "start": "cds-serve"
+    "start": "cds-serve",
+    "watch-user_ui": "cds watch --open userui/index.html?sap-ui-xx-viewCache=false --livereload false"
   },
   "cds": {
     "fiori": {
-	    "preview": true
+      "preview": true
     },
     "server": {
-	    "index": true
+      "index": true
     },
     "requires": {
       "db": {
         "kind": "hana",
-        "model": ["db"]
+        "model": [
+          "db"
+        ]
       },
       "[production]": {
         "auth": "xsuaa"
       }
     }
   },
-  "private": true
+  "private": true,
+  "workspaces": [
+    "app/*"
+  ],
+  "sapux": [
+    "app/user_ui"
+  ]
 }
