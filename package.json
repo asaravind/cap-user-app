@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "A simple CAP project.",
   "dependencies": {
+    "@cap-js/hana": "^2",
     "@sap/cds": "^9",
     "express": "^4"
   },
@@ -15,12 +16,12 @@
   "cds": {
     "requires": {
       "db": {
-      "kind": "sqlite",
+        "kind": "sqlite",
         "credentials": {
           "url": "db/userdb.sqlite"
         }
-	    }
-	  }
+      }
+    }
   },
   "private": true
 }

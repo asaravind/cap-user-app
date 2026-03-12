@@ -6,10 +6,11 @@ POST http://localhost:4004/api/v1/Users
 Content-Type: application/json
 
 {
-    "ID": 6,
+    "ID": 7,
     "name": "Aravind",
     "email": "Aravind@example.com",
-    "phone": "9000000006"
+    "phone": "9000000007",
+    "roles_ID": 1
 }
 
 ###
